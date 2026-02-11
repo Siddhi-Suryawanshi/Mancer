@@ -1,0 +1,146 @@
+.main-bg { -fx-background-color: #121212; }
+
+.content-area-white {
+    -fx-background-color: white;
+}
+
+
+/* The inner container for tab content */
+.tab-content-inner {
+    /*-fx-background-color: #1E1E1E;*/
+    -fx-border-color: #E0E0E0; /* Subtle border for definition */
+    -fx-border-width: 0 1 1 1;
+}
+
+/* Styling for the scrollable list of devices */
+.device-scroll-pane {
+    -fx-background-color: white;
+    -fx-border-color: #CCCCCC;
+    -fx-border-width: 1px;
+    -fx-padding: 0;
+}
+
+.device-scroll-pane > .viewport {
+    -fx-background-color: white;
+}
+
+.device-list-container {
+    -fx-background-color: white;
+}
+
+/* Styling for the checkboxes */
+.device-check {
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-cursor: hand;
+}
+
+/* A new secondary button style (like for "Scan IPs") */
+.secondary-btn {
+    -fx-background-color: #F0F0F0;
+    -fx-text-fill: #555555;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 8 20;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+.secondary-btn:hover {
+    -fx-background-color: #E0E0E0;
+    -fx-text-fill: #333333;
+}
+
+/* Dark Icon Button (for the back arrow) */
+.icon-btn-dark {
+    -fx-background-color: transparent;
+    -fx-text-fill: #555555;
+    -fx-font-size: 20px;
+    -fx-padding: 5;
+    -fx-cursor: hand;
+}
+.icon-btn-dark:hover {
+    -fx-text-fill: #000000;
+}
+
+.select-all-checkbox {
+	-fx-text-fill: white;
+}
+
+.device-check {
+	-fx-padding: 0 0 10 5;
+    -fx-border-color: #444444;
+    -fx-border-width: 0 0 1 0;
+}
+
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #1E1E1E;
+    -fx-border-color: #333333;
+    -fx-border-width: 0 1 0 0;
+}
+
+.sidebar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #AAAAAA;
+    -fx-font-size: 16px;
+    -fx-padding: 10 15;
+    -fx-background-radius: 5;
+}
+
+.sidebar-btn:hover { -fx-background-color: #2D2D2D; -fx-text-fill: white; }
+
+.sidebar-btn.active {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* The "Contribute" button at bottom */
+.sidebar-btn-flat {
+    -fx-background-color: transparent;
+    -fx-text-fill: #AAAAAA;
+    -fx-font-size: 13px;
+}
+
+/* Segmented Tabs (Like the Figma) */
+.segmented-tabs .tab-header-background { -fx-background-color: transparent; }
+
+.segmented-tabs .tab {
+    -fx-background-color: #2D2D2D;
+    -fx-background-insets: 0;
+    -fx-padding: 8 25;
+}
+
+.segmented-tabs .tab:selected {
+    -fx-background-color: #E0E0E0; /* Light gray like Figma */
+}
+
+.segmented-tabs .tab:selected .tab-label { -fx-text-fill: black; }
+
+/* Form Elements */
+.dark-input {
+    -fx-background-color: #2D2D2D;
+    -fx-text-fill: white;
+    -fx-border-color: #444444;
+    -fx-border-radius: 3;
+}
+
+/* The Lime "Next" Button */
+.next-btn {
+    -fx-background-color: #D4FF00; /* Neon Lime */
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-padding: 8 40;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+}
+
+.next-btn:hover { -fx-background-color: #e6ff66; }
+
+/* Top Bar Icons */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+}

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox fx:id="homeRoot" spacing="25.0" styleClass="main-bg" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.MainController">
+	<children>
+		<Text fill="WHITE" text="Group Installation">
+			<font><Font name="System Bold" size="18.0" /></font>
+        </Text>
+            
+            
+            
+		<TabPane prefHeight="400.0" styleClass="segmented-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+			<tabs>
+                <Tab text="winget">
+				   <content>
+				      <VBox spacing="20.0" styleClass="tab-content-inner">
+				         <children>
+				            <HBox alignment="CENTER_LEFT" spacing="15.0">
+				               <children>
+				                  <Label text="Search Software:" textFill="white">
+				                     <font><Font name="System Bold" size="16.0" /></font>
+				                  </Label>
+				                  <TextField promptText="Enter Name..." styleClass="search-input" prefWidth="250.0" />
+				               </children>
+				            </HBox>
+				
+				            <Label text="Softwares Available:" textFill="white">
+				               <font><Font name="System Bold" size="16.0" /></font>
+				            </Label>
+				
+				            <ScrollPane fitToWidth="true" prefHeight="250.0" styleClass="software-scroll-pane">
+				               <content>
+				                  <VBox spacing="10.0" styleClass="software-list-container">
+				                     <children>
+				                        <CheckBox text="Visual Studio Code" styleClass="software-check" selected="true" />
+				                        <CheckBox text="Visual Studio Code" styleClass="software-check" selected="true" />
+				                        <CheckBox text="Visual Studio Code" styleClass="software-check" selected="true" />
+				                        <CheckBox text="Google Chrome" styleClass="software-check" />
+				                        <CheckBox text="Node.js" styleClass="software-check" />
+				                        <CheckBox text="Git" styleClass="software-check" />
+				                     </children>
+				                     <padding><Insets bottom="10.0" left="10.0" right="10.0" top="10.0" /></padding>
+				                  </VBox>
+				               </content>
+				            </ScrollPane>
+				
+				            <HBox alignment="CENTER_RIGHT">
+				               <children>
+				                  <Button styleClass="next-btn" text="Next" 
+				                  onAction="#handleNext"/>
+				               </children>
+				            </HBox>
+				         </children>
+				         <padding><Insets bottom="20.0" left="25.0" right="25.0" top="20.0" /></padding>
+				      </VBox>
+				   </content>
+				</Tab>
+				
+				
+				
+                <Tab text="wizard based">
+                     <content>
+                        <VBox spacing="20.0" styleClass="tab-content-inner">
+                           <children>
+                              <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                 <children>
+                                    <Label text="Select Wizard:" textFill="WHITE">
+                                    	<font><Font name="System Bold" size="16.0" /></font>
+                                    </Label>
+                                    <TextField promptText="Browse" styleClass="search-input" prefWidth="250.0" />
+                                 </children>
+                              </HBox>
+                              <VBox spacing="10.0">
+                                 <children>
+                                    <Label text="Specify Steps:" textFill="WHITE">
+                                    	<font><Font name="System Bold" size="16.0" /></font>
+                                    </Label>
+                                    <TextArea prefHeight="150.0" styleClass="dark-input" />
+                                 </children>
+                              </VBox>
+                              <AnchorPane>
+                                 <children>
+                                    <Button layoutX="450.0" styleClass="next-btn" text="Next" AnchorPane.rightAnchor="10.0" />
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                           <padding><Insets top="20.0" /></padding>
+                        </VBox>
+                     </content>
+                  </Tab>
+              </tabs>
+		</TabPane>
+            
+            
+            
+	</children>
+	<padding><Insets bottom="30.0" left="30.0" right="30.0" top="30.0" /></padding>
+</VBox>
