@@ -24,12 +24,19 @@ public class MainController {
     
     @FXML
     private void handleNext(ActionEvent event) {
-    	
+    	// Redirects to Devices-Screen
     	loadCenterContent(event, "/application/fxml/Devices-Screen.fxml");
     }
     
     @FXML
+    private void handleNextToStatus(ActionEvent event) {
+    	// Navigates to Installation-Status Screen
+    	loadCenterContent(event, "/application/fxml/Status-Screen.fxml");
+    }
+    
+    @FXML
     private void handleBackNavigation(ActionEvent event) {
+    	// goes back to Home-Screen
     	loadCenterContent(event, "/application/fxml/Home-Screen.fxml");
     }
     

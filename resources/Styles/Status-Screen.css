@@ -1,0 +1,19 @@
+.dark-table {
+    -fx-background-color: transparent;
+    -fx-border-color: black;
+}
+
+.dark-table .column-header {
+    -fx-background-color: #121212; /* Light header as per Figma */
+    -fx-border-color: #DDDDDD;
+}
+
+.dark-table .column-header .label {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+.dark-table .cell {
+    -fx-text-fill: white;
+    -fx-background-color: #1E1E1E; /* Matches your dark background */
+}

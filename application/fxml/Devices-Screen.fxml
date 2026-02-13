@@ -71,7 +71,7 @@
                         <HBox alignment="CENTER_RIGHT" spacing="20.0">
                            <children>
                               <Button styleClass="secondary-btn" text="Scan IPs in Network" />
-                              <Button styleClass="next-btn" text="Next" />
+                              <Button styleClass="next-btn" text="Next" onAction="#handleNextToStatus" />
                            </children>
                         </HBox>
                      </children>
