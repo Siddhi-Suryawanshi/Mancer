@@ -1,5 +1,6 @@
 package application;
 	
+import Database.DatabaseInitializer;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.stage.Stage;
@@ -12,6 +13,10 @@ public class Main extends Application {
 	@Override
 	public void start(Stage primaryStage) {
 		try {
+			
+			DatabaseInitializer.initialize();
+//			AddApps.addAppliction();
+			
 			// 1. Load the Welcome-Screen (The Shell with Sidebar and Top Bar)
 			FXMLLoader loader = new FXMLLoader(getClass().getResource("fxml/Layout-Screen.fxml"));
 			BorderPane root = loader.load();
@@ -35,6 +40,9 @@ public class Main extends Application {
 			
 			primaryStage.setScene(scene);
 			primaryStage.show();
+			
+			
+			
 			
 		} catch(Exception e) {
 			e.printStackTrace();
